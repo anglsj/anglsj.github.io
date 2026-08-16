@@ -325,21 +325,6 @@ ul { list-style: none; }
 .skill-tags span:hover { border-color: var(--primary); color: var(--primary); }
 
 /* ============ 作品集 ============ */
-.filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 44px; }
-.filter-btn {
-  padding: 10px 22px;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 50px;
-  cursor: pointer;
-  transition: var(--transition);
-}
-.filter-btn:hover { border-color: var(--primary); color: var(--primary); }
-.filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3); }
-
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -396,30 +381,10 @@ ul { list-style: none; }
 .portfolio-info h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .portfolio-info p { font-size: 14px; color: var(--text-secondary); }
 
-/* ============ 照片墙 ============ */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-}
-.gallery-item {
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  aspect-ratio: 1;
-  position: relative;
-}
-.gallery-item img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
-.gallery-item:hover img { transform: scale(1.08); }
-
 /* ============ 联系我 ============ */
 .contact-cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
 .contact-card {
@@ -447,43 +412,6 @@ ul { list-style: none; }
   padding: 32px 0;
   font-size: 14px;
 }
-
-/* ============ 灯箱 ============ */
-.lightbox {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  background: rgba(15, 23, 42, 0.9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
-  padding: 40px;
-}
-.lightbox.show { opacity: 1; pointer-events: auto; }
-.lightbox img {
-  max-width: 90vw;
-  max-height: 85vh;
-  border-radius: 12px;
-  box-shadow: var(--shadow-lg);
-  transform: scale(0.9);
-  transition: transform 0.3s ease;
-}
-.lightbox.show img { transform: scale(1); }
-.lightbox-close {
-  position: absolute;
-  top: 24px; right: 32px;
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 44px;
-  line-height: 1;
-  cursor: pointer;
-  transition: var(--transition);
-}
-.lightbox-close:hover { color: var(--accent); transform: rotate(90deg); }
 
 /* ============ 回到顶部 ============ */
 .back-top {
@@ -524,8 +452,7 @@ ul { list-style: none; }
   .hero-avatar { order: -1; }
   .hero-avatar img { max-width: 280px; }
   .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
-  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
-  .contact-cards { grid-template-columns: repeat(2, 1fr); }
+  .contact-cards { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 640px) {
@@ -549,7 +476,6 @@ ul { list-style: none; }
   .nav-link.nav-cta { margin-left: 0; }
 
   .portfolio-grid { grid-template-columns: 1fr; }
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .contact-cards { grid-template-columns: 1fr; }
   .timeline { padding-left: 24px; }
   .timeline-dot { left: -24px; }

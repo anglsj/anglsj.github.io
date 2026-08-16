@@ -41,53 +41,6 @@ function highlightNav() {
   });
 }
 
-/* ============ 作品集筛选 ============ */
-const filterBtns = document.querySelectorAll('.filter-btn');
-const portfolioItems = document.querySelectorAll('.portfolio-item');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const filter = btn.dataset.filter;
-
-    portfolioItems.forEach(item => {
-      const match = filter === 'all' || item.dataset.category === filter;
-      item.classList.toggle('hidden', !match);
-      if (match) {
-        item.style.animation = 'none';
-        void item.offsetWidth; // 触发重排以重启动画
-        item.style.animation = '';
-      }
-    });
-  });
-});
-
-/* ============ 照片墙灯箱 ============ */
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightboxImg');
-const lightboxClose = document.getElementById('lightboxClose');
-
-document.querySelectorAll('.gallery-item img').forEach(img => {
-  img.addEventListener('click', () => {
-    lightboxImg.src = img.dataset.full || img.src;
-    lightbox.classList.add('show');
-    document.body.style.overflow = 'hidden';
-  });
-});
-
-function closeLightbox() {
-  lightbox.classList.remove('show');
-  document.body.style.overflow = '';
-}
-lightboxClose.addEventListener('click', closeLightbox);
-lightbox.addEventListener('click', e => {
-  if (e.target === lightbox) closeLightbox();
-});
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeLightbox();
-});
-
 /* ============ 滚动显现动画 ============ */
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {

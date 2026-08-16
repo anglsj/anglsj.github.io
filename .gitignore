@@ -1,2 +1,7 @@
 .codebuddy/
 gen_svg.py
+
+# 本地临时脚本与中间产物（不提交到线上）
+_*.py
+_pdf_images/
+resume_source.md
