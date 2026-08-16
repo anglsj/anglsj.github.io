@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="200" cy="150" r="55" fill="#ffffff" opacity="0.95"/>
+  <path d="M200 225 C 128 225 108 325 108 385 L 292 385 C 292 325 272 225 200 225 Z" fill="#ffffff" opacity="0.95"/>
+  <text x="200" y="70" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" fill="#ffffff" text-anchor="middle" opacity="0.9">个人照片</text>
+</svg>
